@@ -1,0 +1,125 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background: #1e1e2f; /* fundo escuro */
+    color: #ffffff;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+/* Container principal */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: linear-gradient(145deg, #3a0ca3, #7209b7);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    border: 2px solid #8e2de2;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Título */
+h2 {
+    font-size: 2rem;
+    color: #f5f5ff;
+    margin-bottom: 25px;
+    text-align: center;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+}
+
+/* Lista de itens */
+ul {
+    list-style: none;
+}
+
+ul li {
+    background: rgba(255,255,255,0.05);
+    border-left: 5px solid #7209b7;
+    margin: 12px 0;
+    padding: 18px 20px;
+    border-radius: 10px;
+    transition: background 0.3s ease, transform 0.2s ease, border-left 0.3s ease;
+    cursor: pointer;
+}
+
+ul li:hover {
+    background: rgba(114, 9, 183, 0.7);
+    border-left: 5px solid #4cc9f0;
+    transform: translateX(5px);
+}
+
+/* Botões */
+button {
+    background: #4cc9f0;
+    color: #1e1e2f;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background: #7209b7;
+    color: #fff;
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(114, 9, 183, 0.5);
+}
+
+/* Inputs */
+input[type="text"], input[type="search"], select {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0 20px 0;
+    border: 2px solid #7209b7;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+    color: #fff;
+    font-size: 1rem;
+    transition: border 0.3s ease, background 0.3s ease;
+}
+
+input:focus {
+    border-color: #4cc9f0;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+th, td {
+    padding: 12px 25px; /* aumenta o espaçamento horizontal e vertical */
+}
+
+th {
+    background-color: rgba(255,255,255,0.1);
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(255,255,255,0.05);
+}
+
+tr:hover {
+    background-color: rgba(255,255,255,0.2);
+}
